@@ -1,5 +1,5 @@
 ENGR101-Project-3 wiki
-Meeting Log:
+* Meeting Log:
 02/06/20 First Meeting:
 1.  Appointed the team’s positions
 2. Made an initial plan for starting up the project and who is doing what.
@@ -9,7 +9,7 @@ Meeting Log:
 3. We sorted out the logistics with what operating system everyone was using and how we are going to manage the code for everyone.
       * Elliot and Sukhjinder: Linux
       * Will and Zunayed: Windows
-03/06/20 Second Meeting:
+* 03/06/20 Second Meeting:
 1. Sorted out the schedule for the next main part of the project
       * Elliot sorting out the code for core part of project
       * Will and Zunayed sorting out the test cases for the core part fo code
